@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>calculator</title>
+</head>
+<body>
+    <h1>احسب مجموع رقمين</h1>
+    <form method="POST" action="/calculate">
+        <input type="number" name="num1" placeholder="الرقم الأول" required>
+        <input type="number" name="num2" placeholder="الرقم الثاني" required>
+        <button type="submit">احسب</button>
+    </form>
+
+    {% if result is not none %}
+        <h2>الناتج: {{ result }}</h2>
+    {% endif %}
+</body>
+</html>
